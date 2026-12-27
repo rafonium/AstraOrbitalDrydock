@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <KspUseCore>true</KspUseCore>
+    <KspDevVerifyOutput>true</KspDevVerifyOutput>
+    <Version>1.0.0</Version>
+    <NuGetAudit>false</NuGetAudit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Launchpad">
+      <HintPath>$(KspGameDataDir)ExtraplanetaryLaunchpads\Plugins\Launchpad.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
