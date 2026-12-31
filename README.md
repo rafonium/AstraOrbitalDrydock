@@ -2,7 +2,7 @@
 
 AstraOrbitalDrydock adds the ASTRA S-08 "Slipway" (`astraSlipway08`), a deployable four-rail orbital assembly drydock for Kerbal Space Program 1.12.5 integrated with Extraplanetary Launchpads.
 
-Note: This is an earlier standalone orbital drydock project superseded by [Keelworks](https://github.com/rafonium/Keelworks).
+This is an earlier standalone orbital drydock project superseded by [Keelworks](https://github.com/rafonium/Keelworks).
 
 ![ASTRA S-08 Slipway deployed](docs/renders/01-Deployed.png)
 ![ASTRA S-08 Slipway stowed for launch](docs/renders/02-Stowed.png)
